@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="600" viewBox="0 0 480 600" role="img" aria-label="Why choose us placeholder">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ecfdf5"/>
+      <stop offset="100%" style="stop-color:#e2e8f0"/>
+    </linearGradient>
+  </defs>
+  <rect width="480" height="600" fill="url(#bg)"/>
+  <text x="240" y="290" text-anchor="middle" font-family="system-ui,sans-serif" font-size="20" font-weight="600" fill="#065f46">Why Choose Us</text>
+  <text x="240" y="325" text-anchor="middle" font-family="system-ui,sans-serif" font-size="14" fill="#64748b">Replace with public/images/why-choose-us.jpg</text>
+  <text x="240" y="350" text-anchor="middle" font-family="system-ui,sans-serif" font-size="13" fill="#64748b">or set ATI_WHY_CHOOSE_IMAGE in .env</text>
+</svg>
